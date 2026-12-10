@@ -1,4 +1,4 @@
-const API_KEY = "696d7b2a78de46e902be296561d8a9ea"; // apna OpenWeatherMap API key daalo
+const API_KEY = "696d7b2a78de46e902be296561d8a9ea"; // Enter your OpenWeatherMap API key 
 const BASE_URL = "https://api.openweathermap.org/data/2.5";
 
 const cityInput = document.getElementById("cityInput");
